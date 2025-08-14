@@ -35,7 +35,7 @@ Get started quickly by deploying to Heroku with just one click:
 
 - **Clone the Repository:**  
   ```bash
-  git clone https://github.com/rezmusicXbot/Rez-Music && cd Rez-Music
+  git clone https://github.com/rez123098/Musicbotapii && cd Rez-Music
   ```
   
 
